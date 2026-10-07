@@ -17,6 +17,7 @@ Content modules:
     - perl5.plugin.backend.main (namespace=hurricup)
     - perl5.lang.mojo.common.main (namespace=com.perl5.lang.mojo_$implicit)
     - perl5.plugin.common.main (namespace=hurricup)
+    - intellij.platform.execution
  - perl5.lang.mojo.frontend.main (namespace=com.perl5.lang.mojo_$implicit) (OPTIONAL); lib/modules/perl5.lang.mojo.frontend.main.jar
   - Dependencies:
     - intellij.platform.frontend

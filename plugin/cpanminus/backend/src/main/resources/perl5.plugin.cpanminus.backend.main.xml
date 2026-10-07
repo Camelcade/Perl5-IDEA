@@ -19,6 +19,7 @@
     <module name="perl5.plugin.backend.main"/>
     <module name="perl5.plugin.cpanminus.common.main"/>
     <module name="perl5.plugin.common.main"/>
+    <module name="intellij.platform.execution.impl"/>
   </dependencies>
   <resource-bundle>messages.PerlCpanminusBundle</resource-bundle>
 

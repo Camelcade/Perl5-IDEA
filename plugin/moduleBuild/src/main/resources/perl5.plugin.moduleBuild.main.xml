@@ -18,6 +18,8 @@
   <dependencies>
     <module name="perl5.plugin.backend.main"/>
     <module name="perl5.plugin.common.main"/>
+    <module name="intellij.platform.execution"/>
+    <module name="intellij.platform.execution.impl"/>
   </dependencies>
   <resource-bundle>messages.ModuleBuildBundle</resource-bundle>
 

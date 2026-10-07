@@ -3,6 +3,7 @@
     <module name="perl5.plugin.backend.main" namespace="hurricup"/>
     <module name="perl5.lang.mojo.common.main"/>
     <module name="perl5.plugin.common.main" namespace="hurricup"/>
+    <module name="intellij.platform.execution"/>
   </dependencies>
 
   <resource-bundle>messages.MojoBundle</resource-bundle>

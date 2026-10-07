@@ -43,7 +43,7 @@ Text: DOCKERFILE; Tail: null; Type: inject with Dockerfile; Icon: /DockerFile_1.
 Text: DTD; Tail: null; Type: inject with DTD; Icon: /dtd.svg; Type Icon: null
 	Lookups: DTD
 	String: DTD
-Text: ECMA6; Tail: null; Type: inject with ECMAScript 6; Icon: /javaScript.svg; Type Icon: null
+Text: ECMA6; Tail: null; Type: inject with ECMAScript 6; Icon: null; Type Icon: null
 	Lookups: ECMA6
 	String: ECMA6
 Text: EDITOR_CONFIG; Tail: null; Type: inject with EditorConfig; Icon: /editorconfig.svg; Type Icon: null

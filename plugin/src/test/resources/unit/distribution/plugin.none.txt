@@ -53,6 +53,7 @@ Content modules:
     - perl5.plugin.backend.main (namespace=hurricup)
     - perl5.plugin.cpanminus.common.main (namespace=hurricup)
     - perl5.plugin.common.main (namespace=hurricup)
+    - intellij.platform.execution.impl
  - perl5.plugin.cpanminus.common.main (namespace=hurricup) (OPTIONAL); lib/modules/perl5.plugin.cpanminus.common.main.jar
   - Dependencies:
     - perl5.plugin.common.main (namespace=hurricup)
@@ -98,6 +99,8 @@ Content modules:
   - Dependencies:
     - perl5.plugin.backend.main (namespace=hurricup)
     - perl5.plugin.common.main (namespace=hurricup)
+    - intellij.platform.execution
+    - intellij.platform.execution.impl
  - perl5.plugin.perlInstall.main (namespace=hurricup) (OPTIONAL); lib/modules/perl5.plugin.perlInstall.main.jar
   - Dependencies:
     - perl5.plugin.backend.main (namespace=hurricup)
@@ -117,6 +120,8 @@ Content modules:
     - perl5.plugin.backend.main (namespace=hurricup)
     - intellij.profiler.common
     - perl5.plugin.common.main (namespace=hurricup)
+    - intellij.platform.execution
+    - intellij.platform.execution.impl
  - perl5.plugin.structureView.main (namespace=hurricup) (OPTIONAL); lib/modules/perl5.plugin.structureView.main.jar
   - Dependencies:
     - perl5.plugin.common.main (namespace=hurricup)
