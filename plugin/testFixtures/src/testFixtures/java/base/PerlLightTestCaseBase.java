@@ -2981,7 +2981,7 @@ public abstract class PerlLightTestCaseBase extends BasePlatformTestCase {
     String newText = getEditorText();
     TextRange changedRange = ChangedPsiRangeUtil.getChangedPsiRange(psiFile, (FileElement)fileNode, newText);
     Assert.assertNotNull("No changes", changedRange);
-    Couple<ASTNode> roots = BlockSupportImpl.findReparseableNodeAndReparseIt((PsiFileImpl)psiFile, fileNode, changedRange, newText);
+    var roots = BlockSupportImpl.reparseIncrementally((PsiFileImpl)psiFile, fileNode, changedRange, newText);
 
     StringBuilder result = new StringBuilder("Reparsing block").append(SEPARATOR_NEWLINES);
 
@@ -2989,8 +2989,8 @@ public abstract class PerlLightTestCaseBase extends BasePlatformTestCase {
       result.append("Full reparse");
     }
     else {
-      result.append(roots.first).append(SEPARATOR_NEWLINES);
-      result.append(roots.first.getChars());
+      result.append(roots.getOldNode()).append(SEPARATOR_NEWLINES);
+      result.append(roots.getOldNode().getChars());
     }
     result.append(SEPARATOR_NEWLINES).append("After typing").append(SEPARATOR_NEWLINES);
     result.append(getEditorTextWithCaretsAndSelections());
