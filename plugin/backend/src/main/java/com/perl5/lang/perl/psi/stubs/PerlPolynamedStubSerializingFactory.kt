@@ -24,7 +24,7 @@ import com.intellij.psi.tree.IElementType
 import com.perl5.lang.perl.parser.Class.Accessor.ClassAccessorElementTypes.CLASS_ACCESSOR_METHOD
 import com.perl5.lang.perl.psi.impl.PerlPolyNamedElement
 import com.perl5.lang.perl.psi.stubs.PerlStubElementTypes.*
-import fleet.fastutil.ints.Int2ObjectOpenHashMap
+import it.unimi.dsi.fastutil.ints.Int2ObjectOpenHashMap
 import it.unimi.dsi.fastutil.objects.Object2IntOpenHashMap
 import java.io.IOException
 
